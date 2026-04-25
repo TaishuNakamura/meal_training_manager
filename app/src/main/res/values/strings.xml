@@ -1,0 +1,52 @@
+<resources>
+    <string name="app_name">MealTrainingManager</string>
+
+    <string name="intake_text">本日の摂取量</string>
+
+    <string name="cal">カロリー：</string>
+    <string name="cal_sum">0</string>
+    <string name="cal_unit">kcal</string>
+    <string name="protein">タンパク質：</string>
+    <string name="protein_sum">0</string>
+    <string name="carbo">糖質：</string>
+    <string name="carbo_sum">0</string>
+    <string name="fat">脂質：</string>
+    <string name="fat_sum">0</string>
+    <string name="gram">g</string>
+
+    <string name="brackets_start">(</string>
+    <string name="guide_text">目安量：</string>
+    <string name="guide_value">0</string>
+    <string name="brackets_end">)</string>
+
+    <string name="profile">現在の身体情報を登録</string>
+    <string name="today_meal">食事登録</string>
+    <string name="graph">グラフ</string>
+    <string name="calender">カレンダー</string>
+    <string name="training">トレーニング登録</string>
+
+    <string name="profile_text">現在の数値を入力してください</string>
+
+    <string name="height">身長：</string>
+    <string name="height_unit">ｃｍ</string>
+    <string name="weight">体重：</string>
+    <string name="weight_unit">㎏</string>
+    <string name="fat_percent">体脂肪率：</string>
+    <string name="fat_percent_unit">％</string>
+
+    <string name="register">登録</string>
+    <string name="food_list">食材リスト</string>
+    <string name="food_register">食材を登録する</string>
+
+    <string name="food_name">食材名：</string>
+    <string name="per_gram">100gあたりの</string>
+
+    //スピナー用
+    <string-array name="training_site">
+        <item>胸</item>
+        <item>背中</item>
+        <item>腕</item>
+        <item>腹</item>
+        <item>脚</item>
+    </string-array>
+</resources>
